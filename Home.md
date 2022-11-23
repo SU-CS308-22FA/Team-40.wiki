@@ -1,6 +1,6 @@
 Use Case Diagram:
 
-![usecasediagram](https://user-images.githubusercontent.com/100446776/203655232-c52da348-5f3b-4a25-ba93-8550a026a2be.png)
+![useCaseDiagramTeam40](https://user-images.githubusercontent.com/100446776/203655710-c9a08330-e824-4bb5-a901-96bfc69b07a6.png)
 
 Issue 8 Display teams:
 
